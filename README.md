@@ -6,4 +6,4 @@ Fabric, Minecraft 1.21 to 26.4.1. Download the jar from [Releases](../../release
 
 Some servers and tier tests do not allow mods like this. Check the rules first.
 
-Idea and design by _Z3E. Code and artwork made with AI (Claude). All rights reserved.
+Idea, artwork and design by _Z3E. Code made with AI (Claude). All rights reserved.
